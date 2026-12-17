@@ -1,0 +1,16 @@
+# Maven build outputs
+target/
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+
+# Compiled Java bytecode files (safety net outside target/)
+*.class
+
+# Log files
+*.log
+
+# OS-generated metadata files
+.DS_Store
+Thumbs.db
